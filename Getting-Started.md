@@ -15,7 +15,7 @@ To install KALUS, follow these steps:
 1. Locate and execute Kalus.exe.
 2. If your anti-virus software flags KALUS, manually allow the software to be executed to ensure its proper functioning. 
    * If it's windows anti-virus, click onto `More info` then `Run anyway` (it should only ask on the first execution).
-3. The application should open, if not refer to the [troubleshooting](Troubleshooting-Issues) page.
+3. The application should open, if not refer to the [troubleshooting](https://github.com/KurwaClown/KALUS/wiki/Troubleshooting-Issues) page.
 
 
 ***
