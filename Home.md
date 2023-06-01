@@ -1,4 +1,4 @@
-1. [What is KALUS ?](#What-is-KALUS-?)
+1. [What is KALUS ?](##what-is-kalus-)
 2. Who is it for ?
 3. Why use it ?
 
