@@ -1,7 +1,7 @@
-1. [Control Panel](control-panel)
-2. [Activating features](activating-features)
-3. [Setting your champion picks or bans preferences](setting-your-champion-picks-or-bans-preferences)
-4. [Setting your preferences](setting-your-preferences)
+1. [Control Panel](#control-panel)
+2. [Activating features](#activating-features)
+3. [Setting your champion picks or bans preferences](#setting-your-champion-picks-or-bans-preferences)
+4. [Setting your preferences](#setting-your-preferences)
 
 
 ## Control Panel
