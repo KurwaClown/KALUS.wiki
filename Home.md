@@ -1,6 +1,6 @@
-1. [What is KALUS ?](##what-is-kalus-)
-2. Who is it for ?
-3. Why use it ?
+1. [What is KALUS ?](#what-is-kalus-)
+2. [Who is it for ?](#who-is-it-for-)
+3. [Why use it ?](#why-use-it-)
 
 ## What is KALUS ?
 
@@ -10,6 +10,12 @@ This documentation provides a guide to help you make the most of the application
 
 ## Who is it for ?
 
+Tired of waiting for the ready check? Don't want to be bother with setting your runes? Or maybe you simply wants the ability to select skins randomly!
 
+**KALUS has you covered !**
+
+The main goal of the application is too handle actions from the client where the player usually needs to be present.
 
 ## Why use it ?
+
+KALUS can help you perform actions that you can sometimes forget and that could affect your games or account. For example, it can make sure your rune page is set every game so that you don't end up with a page from a previous game as support while currently playing as a top laner.
