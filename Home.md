@@ -19,3 +19,7 @@ The main goal of the application is too handle actions from the client where the
 ## Why use it ?
 
 KALUS can help you perform actions that you can sometimes forget and that could affect your games or account. For example, it can make sure your rune page is set every game so that you don't end up with a page from a previous game as support while currently playing as a top laner.
+
+
+***
+Learn more about how to [get started](https://github.com/KurwaClown/KALUS/wiki/Getting-Started) or [how to use](https://github.com/KurwaClown/KALUS/wiki/How-to-use) KALUS
