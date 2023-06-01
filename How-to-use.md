@@ -20,8 +20,8 @@ Activating the features is fairly simple! You just have to check the boxes in th
 If you want KALUS to pick or ban champions for you, follow these steps :
 
 * Select the `Characters` Tab at the top
-  * It should be the tab that is selected when you open the application
-* Select a game mode in the middle
+  * It should selected by default when you open the application
+* Select a game mode from the box in the middle
   * If the game mode requires it, select the position and/or the type of selection (pick or ban)
 * Create your selection of champions you want
   * Select a champion from the left list and press the `Add` button to add it to your selection
