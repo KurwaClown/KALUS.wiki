@@ -17,13 +17,16 @@ This documentation provides a guide to help you make the most of the application
 
 ## User Guide
 - Launching KALUS
+- Understanding KALUS
+  - Characters Tab
+  - Preferences Tab
+  - Control Panel
 - Using Automated Actions
   - Getting Ready on Match Found
   - Champion Pick and Ban
   - Aram Swap
   - Rune and Summoner Spells Configuration
 - Randomize Skins
-- Customizing preferences
 
 ## Shortcuts
 - List of keyboard shortcuts available in KALUS
