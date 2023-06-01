@@ -1,6 +1,6 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
-* How to use
-* How it works
-* Troubleshooting Issues
-* References
+* [How to use](How-to-use)
+* [How it works](How-it-works)
+* [Troubleshooting Issues](Troubleshooting-Issues)
+* [References](References)
