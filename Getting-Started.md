@@ -1,5 +1,5 @@
-1. Installation
-2. Running KALUS
+1. [Installation](#installation)
+2. [Running KALUS](#running-the-application)
 
 ## Installation
 
