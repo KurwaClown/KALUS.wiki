@@ -4,6 +4,7 @@ KALUS (KurwaClown Application for League of Legends Unconcerned Summoners) is a 
 
 This documentation provides a guide to help you make the most of the application. Whether you are looking to enhance your client experience or a developer interested in contributing, this wiki has everything you need. Get started by exploring the table of contents below and discover how KALUS can assist you during your usage of League of Legends client.
 
+
 ---
 # Table of Contents
 
