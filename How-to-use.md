@@ -13,7 +13,7 @@ The status border color allows you to determine if the game client is detected (
 
 ## Activating features
 
-Activating the features is fairly easy ! You just have to check the boxes in the control panel of what you want to toggle on or off and KALUS will handle the rest for you according to your preferences. You can toggle them at any moment the application will handle it, even if the client is close or you're in the middle of a champion select.
+Activating the features is fairly simple! You just have to check the boxes in the control panel of what you want to toggle on or off and KALUS will handle the rest for you according to your preferences. You can toggle them at any moment the application will handle it, even if the client is close or you're in the middle of a champion select.
 
 ## Setting your champion picks or bans preferences
 
