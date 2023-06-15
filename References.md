@@ -49,6 +49,7 @@
 | Trade for liked champion | Automatically trade for champion you want |
 | Pick champion dropped on unliked roll | Pick back the champion you had before rolling if the rolled champion is not wanted |
 
+---
 ## Shortcuts
 
 There is other way to create and modify your champion selection than just clicking on the interface buttons.
@@ -61,6 +62,7 @@ There is other way to create and modify your champion selection than just clicki
 | Removing a champion from the selection | `Enter`, `Delete` or `Double Click` |
 | Ordering your selection | `CTRL + Arrow Down` or `CTRL + Arrow Down` |
 
+---
 ## Contact Me
 
 If you need or want to contact me about issues or new feature you would like, you can send me a message to my twitter `@KurwaClown`
